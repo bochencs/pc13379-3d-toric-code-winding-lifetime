@@ -1,0 +1,12 @@
+=== python3 -I -B verify_pc13379.py ===
+PASS sufficient inequalities and a positive field example at beta=5
+PASS 43740 exact signed-polymer deletion comparisons
+PASS exact projected Pauli histories through order 7 and shared-check control
+PASS 512 winding trials, 64 updates past the input cutoff
+PASS 900 rational bath matrix units, 49 sign reversals detected
+
+=== sh check_lean.sh ===
+'Winding.polymerDeletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Winding.jumpDifference' depends on axioms: [propext]
+'Winding.bathIntertwining' depends on axioms: [propext]
+
